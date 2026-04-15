@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219423453005",
+    "project_id": "employee-db-vahrel",
+    "storage_bucket": "employee-db-vahrel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219423453005:android:9e412540b3cb41e0679104",
+        "android_client_info": {
+          "package_name": "com.example.employee_vahrel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxrkMGMR6B8ZiV7jbrAxScO1b8EK0YXeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
